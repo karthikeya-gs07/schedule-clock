@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:GS;src:url(../../android/phone/src/main/res/font/google_sans_flex.ttf)}
+*{box-sizing:border-box;margin:0}
+body{width:1206px;height:1487px;overflow:hidden;font-family:GS,sans-serif;
+ background:radial-gradient(120% 80% at 50% 38%,#ebe8e2 0%,#d9d5cd 45%,#bdb8ae 100%)}
+.strap{position:absolute;left:463px;width:280px;border-radius:70px;
+ background:linear-gradient(90deg,#0b0b0c 0%,#232427 22%,#2c2d31 50%,#1e1f22 78%,#0a0a0b 100%);}
+.strap.top{top:150px;height:520px} .strap.bot{top:860px;height:760px}
+.strap::after{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(180deg,rgba(255,255,255,.025) 0 2px,transparent 2px 9px)}
+.case{position:absolute;left:353px;top:515px;width:500px;height:500px;border-radius:50%;
+ background:radial-gradient(70% 70% at 35% 28%,#4a4c52 0%,#26272b 45%,#0d0e10 80%);
+ box-shadow:inset 0 2px 2px rgba(255,255,255,.18),inset 0 -6px 12px rgba(0,0,0,.6)}
+.shadow{position:absolute;left:383px;top:600px;width:440px;height:440px;border-radius:50%;background:rgba(40,28,16,.55);filter:blur(45px)}
+.crown{position:absolute;left:842px;top:705px;width:34px;height:84px;border-radius:10px;
+ background:linear-gradient(90deg,#141517,#3c3e44 55%,#18191b);box-shadow:4px 6px 14px rgba(0,0,0,.35)}
+.btn{position:absolute;left:838px;top:820px;width:22px;height:46px;border-radius:8px;background:linear-gradient(90deg,#141517,#33353a,#141517)}
+.glass{position:absolute;left:378px;top:540px;width:450px;height:450px;border-radius:50%;background:#000;box-shadow:inset 0 0 0 2px #1b1c1f}
+iframe{position:absolute;left:398px;top:560px;width:410px;height:410px;border:0;border-radius:50%;background:#000}
+.glare{position:absolute;left:378px;top:540px;width:450px;height:450px;border-radius:50%;pointer-events:none;
+ background:radial-gradient(60% 45% at 30% 18%,rgba(255,255,255,.10),transparent 60%),linear-gradient(160deg,rgba(255,255,255,.05),transparent 40%)}
+.pill{position:absolute;left:402px;top:318px;display:flex;gap:6px}
+.pill .t{width:290px;height:102px;border-radius:26px;background:#0b0b0b;padding:24px 26px;color:#fff;font-size:19px;line-height:25px}
+.pill .t span{color:#8a8a8a}
+.pill .i{width:102px;height:102px;border-radius:26px;background:#0b0b0b;display:grid;place-items:center}
+.chip{position:absolute;left:300px;top:678px;width:222px;height:104px;border-radius:52px;
+ background:linear-gradient(135deg,rgba(96,84,80,.78),rgba(60,52,50,.70));
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 30px rgba(0,0,0,.18);color:#fff;padding:24px 0 0 40px;font-size:17px;line-height:27px}
+.chip span{color:rgba(255,255,255,.62)}
+.swatch{position:absolute;left:452px;top:1095px;width:132px;height:162px;border-radius:12px;background:#fff;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.swatch .c{height:104px;background:#d60000;position:relative}
+.swatch .c b{position:absolute;right:8px;top:8px;background:#0b0b0b;color:#fff;font-size:13px;font-weight:500;border-radius:10px;padding:3px 9px}
+.swatch .l{padding:9px 11px 0;font-size:15px;font-weight:700;letter-spacing:.02em;color:#0b0b0b}
+.swatch .l small{display:block;font-weight:400;font-size:11px;color:#666;letter-spacing:0}
+.count{position:absolute;right:42px;top:28px;background:rgba(60,56,50,.72);color:#eee;border-radius:40px;padding:16px 22px;font-size:30px}
+</style></head><body>
+<div class="strap top"></div><div class="strap bot"></div>
+<div class="crown"></div><div class="btn"></div>
+<div class="shadow"></div><div class="case"></div><div class="glass"></div>
+<iframe src="../../prototype/index.html?embed&time=1307&theme=Red%20mode#%5B%7B%22start%22%3A%20%2222%3A00%22%2C%20%22end%22%3A%20%2222%3A30%22%2C%20%22title%22%3A%20%22Release%20check%22%2C%20%22where%22%3A%20%22Zoom%22%7D%2C%20%7B%22start%22%3A%20%2223%3A15%22%2C%20%22end%22%3A%20%2223%3A45%22%2C%20%22title%22%3A%20%22APAC%20sync%22%2C%20%22where%22%3A%20%22Zoom%22%7D%2C%20%7B%22day%22%3A%201%2C%20%22start%22%3A%20%2207%3A30%22%2C%20%22end%22%3A%20%2208%3A00%22%2C%20%22title%22%3A%20%22Stand-up%22%2C%20%22where%22%3A%20%22Google%20Meet%22%7D%2C%20%7B%22day%22%3A%201%2C%20%22start%22%3A%20%2209%3A00%22%2C%20%22end%22%3A%20%2210%3A00%22%2C%20%22title%22%3A%20%22Design%20review%22%2C%20%22where%22%3A%20%22Room%204%22%7D%5D"></iframe><div class="glare"></div>
+<div class="pill"><div class="t">Red mode<br><span>kind to night eyes</span></div>
+ <div class="i"><svg width="46" height="46" viewBox="0 0 24 24"><path d="M15.5 3.5a8.5 8.5 0 1 0 5 13.6A7 7 0 0 1 15.5 3.5z" fill="#d60000"/></svg></div></div>
+<div class="chip"><span>Tomorrow</span><br>Stand-up, 07:30</div>
+<div class="swatch"><div class="c"><b>2027</b></div><div class="l">CALENTIME<small>Red mode · #D60000</small></div></div>
+
+</body></html>
